@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.216.2](https://github.com/cds-snc/ai-answers/compare/v1.216.1...v1.216.2) (2026-12-02)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump react-router-dom to 7.18.7 ([c5964da](https://github.com/cds-snc/ai-answers/commit/c5964daf4a6f3c0889a0402fb212afe134b7fe43))
+* **deps:** bump react-router-dom to 7.18.7 ([752bc43](https://github.com/cds-snc/ai-answers/commit/752bc43fbcabc2bac3075f3b9579c31efc625e10))
+* **deps:** override tar to 8.0.5 ([d2997e4](https://github.com/cds-snc/ai-answers/commit/d2997e422e117d0a78cbcec6bb51b0e941ca22fd))
+* **deps:** override tar to 8.0.5 ([17d7a1b](https://github.com/cds-snc/ai-answers/commit/17d7a1b68e5846d45a853d30546065bd496f5814))
+
 ## [1.216.1](https://github.com/cds-snc/ai-answers/compare/v1.216.0...v1.216.1) (2026-12-02)
 
 
